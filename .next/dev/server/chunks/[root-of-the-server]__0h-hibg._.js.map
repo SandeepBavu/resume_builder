@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///Users/sandeepbavu/resume_builder/app/api/suggestions/route.tsx"],"sourcesContent":["export async function POST(req: Request) {\n  return Response.json({\n    questions: [\n      'Does candidate have leadership experience?',\n      'Any employment gaps?',\n      'Longest tenure?',\n      'Senior level fit?',\n    ],\n  })\n}"],"names":["POST","req","Response","json","questions"],"mappings":";;;;AAAO,eAAeA,KAAKC,GAAY;IACrC,OAAOC,SAASC,IAAI,CAAC;QACnBC,WAAW;YACT;YACA;YACA;YACA;SACD;IACH;AACF"}}]
+}

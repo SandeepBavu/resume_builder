@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///Users/sandeepbavu/resume_builder/app/api/parse/route.tsx"],"sourcesContent":["export async function POST(req: Request) {\n  try {\n    // mock parsing for now\n    return Response.json({\n      text: 'Mock resume content parsed successfully',\n    })\n  } catch (error) {\n    return Response.json(\n      { error: 'Parsing failed' },\n      { status: 500 }\n    )\n  }\n}"],"names":["POST","req","Response","json","text","error","status"],"mappings":";;;;AAAO,eAAeA,KAAKC,GAAY;IACrC,IAAI;QACF,uBAAuB;QACvB,OAAOC,SAASC,IAAI,CAAC;YACnBC,MAAM;QACR;IACF,EAAE,OAAOC,OAAO;QACd,OAAOH,SAASC,IAAI,CAClB;YAAEE,OAAO;QAAiB,GAC1B;YAAEC,QAAQ;QAAI;IAElB;AACF"}}]
+}

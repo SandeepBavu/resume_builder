@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///Users/sandeepbavu/resume_builder/app/api/chat/route.tsx"],"sourcesContent":["export async function POST(req: Request) {\n  try {\n    const body = await req.json()\n\n    if (!body.messages) {\n      return Response.json({ error: 'No messages' }, { status: 400 })\n    }\n\n    const lastMessage = body.messages[body.messages.length - 1]?.content || ''\n\n    return Response.json({\n      answer: `Mock response for: ${lastMessage}`,\n    })\n  } catch (error) {\n    console.error('API ERROR:', error)\n\n    return Response.json(\n      { error: 'Something went wrong' },\n      { status: 500 }\n    )\n  }\n}"],"names":["POST","req","body","json","messages","Response","error","status","lastMessage","length","content","answer","console"],"mappings":";;;;AAAO,eAAeA,KAAKC,GAAY;IACrC,IAAI;QACF,MAAMC,OAAO,MAAMD,IAAIE,IAAI;QAE3B,IAAI,CAACD,KAAKE,QAAQ,EAAE;YAClB,OAAOC,SAASF,IAAI,CAAC;gBAAEG,OAAO;YAAc,GAAG;gBAAEC,QAAQ;YAAI;QAC/D;QAEA,MAAMC,cAAcN,KAAKE,QAAQ,CAACF,KAAKE,QAAQ,CAACK,MAAM,GAAG,EAAE,EAAEC,WAAW;QAExE,OAAOL,SAASF,IAAI,CAAC;YACnBQ,QAAQ,CAAC,mBAAmB,EAAEH,aAAa;QAC7C;IACF,EAAE,OAAOF,OAAO;QACdM,QAAQN,KAAK,CAAC,cAAcA;QAE5B,OAAOD,SAASF,IAAI,CAClB;YAAEG,OAAO;QAAuB,GAChC;YAAEC,QAAQ;QAAI;IAElB;AACF"}}]
+}
